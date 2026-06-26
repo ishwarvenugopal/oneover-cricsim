@@ -4,7 +4,7 @@ A data-driven cricket simulation game and content engine built in Python.
 
 Users build a two-player team, face a randomly generated opponent, and simulate a one-over cricket battle. The same simulation engine powers both:
 
-* Interactive Streamlit web app
+* Interactive Streamlit web app (https://oneover-cricsim.streamlit.app/)
 * Automated video generation
 * JSON-based match exports
 
